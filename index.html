@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow - Smart Productivity App</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  color:#1f2937;
+  background:#ffffff;
+  scroll-behavior:smooth;
+}
+
+.container{
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+}
+
+header{
+  position:fixed;
+  width:100%;
+  background:white;
+  padding:18px 0;
+  box-shadow:0 4px 20px rgba(0,0,0,0.04);
+  z-index:1000;
+}
+
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+  background:linear-gradient(90deg,#6366f1,#8b5cf6);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links a{
+  margin-left:25px;
+  text-decoration:none;
+  color:#374151;
+  font-weight:500;
+}
+
+.btn{
+  display:inline-block;
+  padding:12px 22px;
+  border-radius:10px;
+  background:linear-gradient(90deg,#6366f1,#8b5cf6);
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+  font-weight:600;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(99,102,241,0.3);
+}
+
+.hero{
+  padding:150px 0 100px;
+  text-align:center;
+  background:linear-gradient(180deg,#f9fafb,#ffffff);
+}
+
+.hero h1{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:18px;
+  color:#6b7280;
+  margin-bottom:35px;
+}
+
+.section{
+  padding:100px 0;
+  text-align:center;
+}
+
+.section h2{
+  font-size:34px;
+  margin-bottom:20px;
+}
+
+.section p.section-sub{
+  color:#6b7280;
+  margin-bottom:50px;
+}
+
+.grid{
+  display:grid;
+  gap:30px;
+}
+
+@media(min-width:768px){
+  .grid-3{
+    grid-template-columns:repeat(3,1fr);
+  }
+}
+
+.card{
+  padding:40px 30px;
+  border-radius:18px;
+  background:white;
+  box-shadow:0 10px 40px rgba(0,0,0,0.06);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 60px rgba(0,0,0,0.08);
+}
+
+.card h3{
+  margin-bottom:15px;
+  font-size:20px;
+}
+
+.pricing{
+  background:#f9fafb;
+}
+
+.price{
+  font-size:32px;
+  font-weight:bold;
+  margin:15px 0;
+}
+
+.highlight{
+  border:2px solid #6366f1;
+  transform:scale(1.05);
+}
+
+.cta{
+  padding:120px 0;
+  text-align:center;
+  background:linear-gradient(90deg,#6366f1,#8b5cf6);
+  color:white;
+}
+
+.cta h2{
+  font-size:36px;
+  margin-bottom:25px;
+}
+
+.cta .btn{
+  background:white;
+  color:#6366f1;
+}
+
+.footer{
+  background:#111827;
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+
+/* Animation */
+.fade{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all 0.9s ease;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">TaskFlow</div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#" class="btn">Start Free Trial</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container fade">
+    <h1>Work Smarter. Achieve More.</h1>
+    <p>TaskFlow helps modern teams stay organized, productive, and focused.</p>
+    <a href="#" class="btn">Get Started Free</a>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <div class="container">
+    <h2 class="fade">Powerful Features</h2>
+    <p class="section-sub fade">Everything you need to manage work efficiently</p>
+    <div class="grid grid-3">
+      <div class="card fade">
+        <h3>Smart Task Management</h3>
+        <p>Organize tasks, set deadlines and track progress easily.</p>
+      </div>
+      <div class="card fade">
+        <h3>Real-Time Collaboration</h3>
+        <p>Work together seamlessly with instant updates.</p>
+      </div>
+      <div class="card fade">
+        <h3>Advanced Analytics</h3>
+        <p>Get insights that improve productivity.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2 class="fade">How It Works</h2>
+    <p class="section-sub fade">Get started in just three simple steps</p>
+
+    <div class="grid grid-3">
+      <div class="card fade">
+        <h3>1. Create Account</h3>
+        <p>Sign up in seconds and set up your workspace.</p>
+      </div>
+
+      <div class="card fade">
+        <h3>2. Add Your Tasks</h3>
+        <p>Organize your daily workflow with ease.</p>
+      </div>
+
+      <div class="card fade">
+        <h3>3. Track Progress</h3>
+        <p>Monitor performance and stay productive.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="pricing" class="section pricing">
+  <div class="container">
+    <h2 class="fade">Simple Pricing</h2>
+    <p class="section-sub fade">Flexible plans for every team</p>
+    <div class="grid grid-3">
+      <div class="card fade">
+        <h3>Basic</h3>
+        <div class="price">$0</div>
+        <p>Perfect for individuals</p>
+      </div>
+      <div class="card highlight fade">
+        <h3>Pro</h3>
+        <div class="price">$24/mo</div>
+        <p>Best for growing teams</p>
+      </div>
+      <div class="card fade">
+        <h3>Enterprise</h3>
+        <div class="price">$59/mo</div>
+        <p>Advanced features included</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2 class="fade">What Our Users Say</h2>
+    <p class="section-sub fade">Trusted by teams worldwide</p>
+
+    <div class="grid grid-3">
+      <div class="card fade">
+        <p>"TaskFlow increased our productivity by 40% in just 2 months."</p>
+        <br>
+        <strong>— Sarah Johnson</strong>
+        <p style="color:gray;font-size:14px;">Project Manager</p>
+      </div>
+
+      <div class="card fade">
+        <p>"The interface is clean, simple, and extremely powerful."</p>
+        <br>
+        <strong>— Michael Lee</strong>
+        <p style="color:gray;font-size:14px;">Startup Founder</p>
+      </div>
+
+      <div class="card fade">
+        <p>"Our team collaboration improved instantly after switching."</p>
+        <br>
+        <strong>— David Brown</strong>
+        <p style="color:gray;font-size:14px;">Team Lead</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cta">
+  <div class="container fade">
+    <h2>Ready to Transform Your Workflow?</h2>
+    <a href="#" class="btn">Start Today</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 TaskFlow. All rights reserved.</p>
+</footer>
+
+<script>
+const faders = document.querySelectorAll(".fade");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+},{ threshold:0.2 });
+
+faders.forEach(el => observer.observe(el));
+</script>
+
+</body>
+  </html>
